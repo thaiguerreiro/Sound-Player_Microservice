@@ -162,7 +162,7 @@ def run_tests():
     part("PART 1: NORMAL USE")
 
     test("Play every sound at full volume")
-    for sound in ["Click", "Ding", "Success", "Error", "Game_over", "Victory_sound"]:
+    for sound in ["Click", "Ding", "Success", "Error", "GameOver", "Victory"]:
         play_sound(sound)
     result("All 6 sounds played")
 
@@ -193,7 +193,7 @@ def run_tests():
     part("PART 3: IS IT STILL RUNNING AFTER THE BAD CALLS?")
 
     test("Normal call after all the bad ones")
-    if play_sound("Victory_sound") == 200:
+    if play_sound("Victory") == 200:
         result("Yes! It still works")
 
 
